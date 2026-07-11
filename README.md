@@ -31,7 +31,8 @@ CodeAlpha_RandomQuoteGenerator
 
 ##  Live Demo
 
-(Add your GitHub Pages link here after deployment.)
+Click here to try the app:
+https://khizrabatool046.github.io/CodeAlpha_RandomQuoteGenerator/
 
 ##  Developed By
 
